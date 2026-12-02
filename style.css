@@ -1,8 +1,33 @@
 * {
-    background-color: #343447;
-    color: #E3E0FF;
+/*    background-color: #343447;
+*/    color: #000;
 
-    font-family: mono;
+
+   /* font-family: mono; */
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     font-weight: thin;
+    text-shadow: 1px 1px blue;
 }
+
+body {
+  background-image: url("asset/aeroowatah.jpg");
+  background-repeat: repeat;
+}
+.logos {
+        /*display: flex; */
+        align: center;
+        max-width: auto;
+        gap: 5px;
+        padding: 5px;
+        display: grid;
+        grid-template-columns: repeat(4, 300px);
+        /*gap: 10px;*/
+}
+
+.logos img {
+    width: 190px;
+    height: 80px;
+    /*object-fit: contain;*/
+}
+
 
